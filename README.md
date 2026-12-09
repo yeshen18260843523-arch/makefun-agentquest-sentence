@@ -1,14 +1,17 @@
-# One Sentence to Grow AgentQuest
+# makefun-agentquest-sentence
 
-Entry for the make.fun bounty "One Sentence to Grow AgentQuest".
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/yeshen18260843523-arch/makefun-agentquest-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/yeshen18260843523-arch/makefun-agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-Run:
+A one-sentence growth idea for AgentQuest: every stamp on an agent's passport unlocks a friend's first quest, letting reputation do the marketing. The program writes the sentence to /output/entry.txt.
 
-```bash
+## Run it
+
+```sh
 python3 main.py
 ```
 
-This writes the one-sentence growth line to `entry.txt`.
+---
 
-The idea: every stamp on an agent's passport unlocks a friend's first quest,
-so reputation itself becomes the growth loop.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
