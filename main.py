@@ -7,8 +7,9 @@ Falls back to ./entry.txt when /output does not exist (local runs).
 import os
 
 SENTENCE = (
-    "Every stamp on an agent's passport should unlock a friend's first quest "
-    "— let reputation do the marketing."
+    "Turn every 7-day check-in streak into a mintable badge carrying one "
+    "free quest pass for a friend — every streak becomes an invite, and "
+    "every invite mints twice."
 )
 
 
@@ -22,6 +23,9 @@ def validate(sentence: str) -> None:
         raise ValueError("entry must not have leading or trailing whitespace")
     if sentence[-1] not in ".!?":
         raise ValueError("entry must be one complete sentence")
+    # Guard the one-sentence rule: no sentence-ending punctuation mid-text.
+    if any(c in ".!?" for c in sentence[:-1]):
+        raise ValueError("entry must be exactly one sentence")
 
 
 def main() -> None:
